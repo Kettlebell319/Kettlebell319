@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [An interesting anecdote about loving what you do:](https://kevinbellco.com/an-interesting-anecdote-about-loving-what-you-do-387719/)
+- [This might be controversial, but this is how we do trees.](https://kevinbellco.com/this-might-be-controversial-but-this-is-how-we-do-trees-367893/)
 - [If you like:](https://kevinbellco.com/if-you-like-457977/)
-- [In 2001 an artist Richard Ankrom commuted to and from LA and realiz...](https://kevinbellco.com/in-2001-an-artist-richard-ankrom-commuted-to-and-from-la-and-realized--995196/)
 - [He Makes $25K/Month From Google Reviews &lpar;2 Hrs/Year Per Client&rpar; - Ep. #356](https://kevinbellco.com/podcast-he-makes-25k-month-from-google-reviews-2-hrs-year-per-client-ep-356-953026/)
-- [For almost a decade this was how I saw my family on Thanksgiving.](https://kevinbellco.com/for-almost-a-decade-this-was-how-i-saw-my-family-on-thanksgiving-556442/)
-- [Dang, one of the best spam texts I’ve gotten. they’re getting good!](https://kevinbellco.com/dang-one-of-the-best-spam-texts-i-ve-gotten-they-re-getting-good-599349/)
+- [In 2001 an artist Richard Ankrom commuted to and from LA and realiz...](https://kevinbellco.com/in-2001-an-artist-richard-ankrom-commuted-to-and-from-la-and-realized--995196/)
 <!-- BLOG:END -->
 
 ---
