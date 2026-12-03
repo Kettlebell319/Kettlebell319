@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Choose Your Crazy: I Triggered the Internet With a GTA Post](https://www.youtube.com/watch?v=U1qaO805XhU)
 - [Dad jokes](https://www.youtube.com/shorts/Ybfpi0Jgk8w)
 - [Is your house the house your kids friends want to be at??](https://www.youtube.com/shorts/S-vCxE7PdHs)
 - [The best pre workout doesn’t exi—](https://www.youtube.com/shorts/SI_embp6aRg)
 - [The Goonies Workout Scene](https://www.youtube.com/shorts/hk_CHxzr7Uc)
-- [This is your Thanksgiving workout](https://www.youtube.com/shorts/j6NjTltgNVE)
 <!-- YOUTUBE:END -->
 
 ---
