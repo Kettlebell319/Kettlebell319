@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [The craziest thing about this story from BTS of bringing JV on the ...](https://kevinbellco.com/the-craziest-thing-about-this-story-from-bts-of-bringing-jv-on-the-pod-164514/)
+- [Addiction to Creation](https://kevinbellco.com/podcast-addiction-to-creation-952da1/)
+- [Things to Do in Orange County This Weekend &lpar;Dec 4-6&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-4-6-e24fd6/)
 - [The $1,500/Month Service Almost Nobody Offers Yet - Ep. #357](https://kevinbellco.com/podcast-the-1-500-month-service-almost-nobody-offers-yet-ep-357-e723eb/)
 - [An interesting anecdote about loving what you do:](https://kevinbellco.com/an-interesting-anecdote-about-loving-what-you-do-387719/)
-- [This might be controversial, but this is how we do trees.](https://kevinbellco.com/this-might-be-controversial-but-this-is-how-we-do-trees-367893/)
-- [If you like:](https://kevinbellco.com/if-you-like-457977/)
-- [In 2001 an artist Richard Ankrom commuted to and from LA and realiz...](https://kevinbellco.com/in-2001-an-artist-richard-ankrom-commuted-to-and-from-la-and-realized--995196/)
 <!-- BLOG:END -->
 
 ---
