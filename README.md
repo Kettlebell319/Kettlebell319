@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
-- [The craziest thing about this story from BTS of bringing JV on the ...](https://kevinbellco.com/the-craziest-thing-about-this-story-from-bts-of-bringing-jv-on-the-pod-164514/)
+- [These dass im not all that impressed with different AI tools like I...](https://kevinbellco.com/these-dass-im-not-all-that-impressed-with-different-ai-tools-like-i-us-975176/)
 - [Addiction to Creation](https://kevinbellco.com/podcast-addiction-to-creation-952da1/)
+- [The craziest thing about this story from BTS of bringing JV on the ...](https://kevinbellco.com/the-craziest-thing-about-this-story-from-bts-of-bringing-jv-on-the-pod-164514/)
 - [Things to Do in Orange County This Weekend &lpar;Dec 4-6&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-4-6-e24fd6/)
 - [The $1,500/Month Service Almost Nobody Offers Yet - Ep. #357](https://kevinbellco.com/podcast-the-1-500-month-service-almost-nobody-offers-yet-ep-357-e723eb/)
-- [An interesting anecdote about loving what you do:](https://kevinbellco.com/an-interesting-anecdote-about-loving-what-you-do-387719/)
 <!-- BLOG:END -->
 
 ---
