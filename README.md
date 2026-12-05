@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [My first YouTube Play button!](https://www.youtube.com/shorts/1aDAcofw47o)
 - [How do you think content is actually made…](https://www.youtube.com/shorts/e-MIfVg5IcI)
 - [You left your career for this?? Yep.](https://www.youtube.com/shorts/8HMYbXOGiUk)
 - [Choose Your Crazy: I Triggered the Internet With a GTA Post](https://www.youtube.com/watch?v=U1qaO805XhU)
 - [Dad jokes](https://www.youtube.com/shorts/Ybfpi0Jgk8w)
-- [Is your house the house your kids friends want to be at??](https://www.youtube.com/shorts/S-vCxE7PdHs)
 <!-- YOUTUBE:END -->
 
 ---
