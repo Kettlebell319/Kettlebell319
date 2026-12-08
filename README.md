@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [Batch 2—](https://kevinbellco.com/batch-2-999663/)
 - [It’s hard to believe this stuff works, but it really does:](https://kevinbellco.com/it-s-hard-to-believe-this-stuff-works-but-it-really-does-376479/)
-- [Honestly…Sometimes it’s cringe for a loooonnnggg time.](https://kevinbellco.com/honestly-sometimes-it-s-cringe-for-a-loooonnnggg-time-790548/)
 - [10 Simple Businesses From the Book Behind Buffett&#39;s Billions - Ep. #358](https://kevinbellco.com/podcast-10-simple-businesses-from-the-book-behind-buffett-s-billions-ep-358-336fc3/)
 - [My wife wanted some legit chocolate chip cookies, so I’m busting ou...](https://kevinbellco.com/my-wife-wanted-some-legit-chocolate-chip-cookies-so-i-m-busting-out-th-269681/)
-- [These dass im not all that impressed with different AI tools like I...](https://kevinbellco.com/these-dass-im-not-all-that-impressed-with-different-ai-tools-like-i-us-975176/)
+- [Honestly…Sometimes it’s cringe for a loooonnnggg time.](https://kevinbellco.com/honestly-sometimes-it-s-cringe-for-a-loooonnnggg-time-790548/)
 <!-- BLOG:END -->
 
 ---
