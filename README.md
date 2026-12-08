@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Becoming a professional athlete at 35??](https://www.youtube.com/shorts/gg9sBQ_B9BU)
 - [My first YouTube Play button!](https://www.youtube.com/shorts/1aDAcofw47o)
 - [How do you think content is actually made…](https://www.youtube.com/shorts/e-MIfVg5IcI)
 - [You left your career for this?? Yep.](https://www.youtube.com/shorts/8HMYbXOGiUk)
 - [Choose Your Crazy: I Triggered the Internet With a GTA Post](https://www.youtube.com/watch?v=U1qaO805XhU)
-- [Dad jokes](https://www.youtube.com/shorts/Ybfpi0Jgk8w)
 <!-- YOUTUBE:END -->
 
 ---
