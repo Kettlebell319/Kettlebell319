@@ -31,10 +31,10 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [$174K in 12 Weeks With Grokbot AI Agents - Ep. #359](https://kevinbellco.com/podcast-174k-in-12-weeks-with-grokbot-ai-agents-ep-359-73f9af/)
+- [I share a lot of different thoughts and ideas throughout the week. ...](https://kevinbellco.com/i-share-a-lot-of-different-thoughts-and-ideas-throughout-the-week-not--710789/)
 - [Batch 2—](https://kevinbellco.com/batch-2-999663/)
 - [It’s hard to believe this stuff works, but it really does:](https://kevinbellco.com/it-s-hard-to-believe-this-stuff-works-but-it-really-does-376479/)
-- [10 Simple Businesses From the Book Behind Buffett&#39;s Billions - Ep. #358](https://kevinbellco.com/podcast-10-simple-businesses-from-the-book-behind-buffett-s-billions-ep-358-336fc3/)
-- [My wife wanted some legit chocolate chip cookies, so I’m busting ou...](https://kevinbellco.com/my-wife-wanted-some-legit-chocolate-chip-cookies-so-i-m-busting-out-th-269681/)
 - [Honestly…Sometimes it’s cringe for a loooonnnggg time.](https://kevinbellco.com/honestly-sometimes-it-s-cringe-for-a-loooonnnggg-time-790548/)
 <!-- BLOG:END -->
 
