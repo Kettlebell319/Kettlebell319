@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [I had a call today with a New Zealand digital marketer and it becam...](https://kevinbellco.com/i-had-a-call-today-with-a-new-zealand-digital-marketer-and-it-became-v-413119/)
+- [AI Makes Dumb People Look Smart](https://kevinbellco.com/podcast-ai-makes-dumb-people-look-smart-308802/)
+- [Things to Do in Orange County This Weekend &lpar;Dec 11-13&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-11-13-c284b4/)
 - [$174K in 12 Weeks With Grokbot AI Agents - Ep. #359](https://kevinbellco.com/podcast-174k-in-12-weeks-with-grokbot-ai-agents-ep-359-73f9af/)
 - [I share a lot of different thoughts and ideas throughout the week. ...](https://kevinbellco.com/i-share-a-lot-of-different-thoughts-and-ideas-throughout-the-week-not--710789/)
-- [Batch 2—](https://kevinbellco.com/batch-2-999663/)
-- [It’s hard to believe this stuff works, but it really does:](https://kevinbellco.com/it-s-hard-to-believe-this-stuff-works-but-it-really-does-376479/)
-- [Honestly…Sometimes it’s cringe for a loooonnnggg time.](https://kevinbellco.com/honestly-sometimes-it-s-cringe-for-a-loooonnnggg-time-790548/)
 <!-- BLOG:END -->
 
 ---
