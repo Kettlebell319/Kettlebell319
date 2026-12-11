@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Can you do this everyday for a year??](https://www.youtube.com/shorts/L7Pd3rq3YZE)
 - [AI Makes Dumb People Look Smart &lpar;and How You Stay Original&rpar;](https://www.youtube.com/watch?v=LwO4VqP66rw)
 - [These pushups will change your life](https://www.youtube.com/shorts/33hHNEMxuhc)
 - [Becoming a professional athlete at 35??](https://www.youtube.com/shorts/gg9sBQ_B9BU)
 - [My first YouTube Play button!](https://www.youtube.com/shorts/1aDAcofw47o)
-- [How do you think content is actually made…](https://www.youtube.com/shorts/e-MIfVg5IcI)
 <!-- YOUTUBE:END -->
 
 ---
