@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [He Makes $13K/Month Checking Gas Bills, 20 Hours a Week - Ep. #360](https://kevinbellco.com/podcast-he-makes-13k-month-checking-gas-bills-20-hours-a-week-ep-360-051cbc/)
+- [I have the luxury to talk to successful entrepreneurs every single day](https://kevinbellco.com/i-have-the-luxury-to-talk-to-successful-entrepreneurs-every-single-day-722082/)
 - [I know this will change in a week but this is my current stack that...](https://kevinbellco.com/i-know-this-will-change-in-a-week-but-this-is-my-current-stack-that-pr-985138/)
-- [Things to Do in Orange County This Weekend &lpar;Dec 11-13&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-11-13-c284b4/)
-- [AI Makes Dumb People Look Smart](https://kevinbellco.com/podcast-ai-makes-dumb-people-look-smart-308802/)
 - [I had a call today with a New Zealand digital marketer and it becam...](https://kevinbellco.com/i-had-a-call-today-with-a-new-zealand-digital-marketer-and-it-became-v-413119/)
-- [$174K in 12 Weeks With Grokbot AI Agents - Ep. #359](https://kevinbellco.com/podcast-174k-in-12-weeks-with-grokbot-ai-agents-ep-359-73f9af/)
+- [Things to Do in Orange County This Weekend &lpar;Dec 11-13&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-11-13-c284b4/)
 <!-- BLOG:END -->
 
 ---
