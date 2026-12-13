@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Day 4 of 100 push ups 40 pull ups and 50 squats](https://www.youtube.com/shorts/BoTbUJxXyP0)
+- [most boring fitness plan you’ll find](https://www.youtube.com/shorts/zSu0pQp4Q2Y)
 - [Can you do this everyday for a year??](https://www.youtube.com/shorts/L7Pd3rq3YZE)
 - [AI Makes Dumb People Look Smart &lpar;and How You Stay Original&rpar;](https://www.youtube.com/watch?v=LwO4VqP66rw)
 - [These pushups will change your life](https://www.youtube.com/shorts/33hHNEMxuhc)
-- [Becoming a professional athlete at 35??](https://www.youtube.com/shorts/gg9sBQ_B9BU)
-- [My first YouTube Play button!](https://www.youtube.com/shorts/1aDAcofw47o)
 <!-- YOUTUBE:END -->
 
 ---
