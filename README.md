@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [This Simple $400K/Year Business Only Runs 3 Months a Year - Ep. #361](https://kevinbellco.com/podcast-this-simple-400k-year-business-only-runs-3-months-a-year-ep-361-3b3a75/)
 - [Super quick story-- and valuable lesson at the end](https://kevinbellco.com/super-quick-story-and-valuable-lesson-at-the-end-768691/)
 - [Anyone can build a meaningful following, I promise you.](https://kevinbellco.com/anyone-can-build-a-meaningful-following-i-promise-you-838008/)
-- [I have the luxury to talk to successful entrepreneurs every single day](https://kevinbellco.com/i-have-the-luxury-to-talk-to-successful-entrepreneurs-every-single-day-722082/)
 - [He Makes $13K/Month Checking Gas Bills, 20 Hours a Week - Ep. #360](https://kevinbellco.com/podcast-he-makes-13k-month-checking-gas-bills-20-hours-a-week-ep-360-051cbc/)
-- [I know this will change in a week but this is my current stack that...](https://kevinbellco.com/i-know-this-will-change-in-a-week-but-this-is-my-current-stack-that-pr-985138/)
+- [I have the luxury to talk to successful entrepreneurs every single day](https://kevinbellco.com/i-have-the-luxury-to-talk-to-successful-entrepreneurs-every-single-day-722082/)
 <!-- BLOG:END -->
 
 ---
