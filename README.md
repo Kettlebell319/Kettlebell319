@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [This workout will prepare you for anything](https://www.youtube.com/shorts/r0k05yYAKcQ)
+- [Steal my workout plan, seriously!](https://www.youtube.com/shorts/ic8Xvt0-2L4)
 - [Protein Rice Krispie apple pie pre workout](https://www.youtube.com/shorts/9BSADUdFLdI)
 - [The best 8min workout with zero warm up needed…](https://www.youtube.com/shorts/fOqVN9PwgYA)
 - [Day 4 of 100 push ups 40 pull ups and 50 squats](https://www.youtube.com/shorts/BoTbUJxXyP0)
-- [most boring fitness plan you’ll find](https://www.youtube.com/shorts/zSu0pQp4Q2Y)
-- [Can you do this everyday for a year??](https://www.youtube.com/shorts/L7Pd3rq3YZE)
 <!-- YOUTUBE:END -->
 
 ---
