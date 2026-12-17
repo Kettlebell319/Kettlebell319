@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [Things to Do in Orange County This Weekend &lpar;Dec 18-20&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-18-20-236513/)
+- [This was an invite to The Koerner Office podcast…](https://kevinbellco.com/this-was-an-invite-to-the-koerner-office-podcast-904628/)
 - [This Simple $400K/Year Business Only Runs 3 Months a Year - Ep. #361](https://kevinbellco.com/podcast-this-simple-400k-year-business-only-runs-3-months-a-year-ep-361-3b3a75/)
 - [Super quick story-- and valuable lesson at the end](https://kevinbellco.com/super-quick-story-and-valuable-lesson-at-the-end-768691/)
 - [Anyone can build a meaningful following, I promise you.](https://kevinbellco.com/anyone-can-build-a-meaningful-following-i-promise-you-838008/)
-- [He Makes $13K/Month Checking Gas Bills, 20 Hours a Week - Ep. #360](https://kevinbellco.com/podcast-he-makes-13k-month-checking-gas-bills-20-hours-a-week-ep-360-051cbc/)
-- [I have the luxury to talk to successful entrepreneurs every single day](https://kevinbellco.com/i-have-the-luxury-to-talk-to-successful-entrepreneurs-every-single-day-722082/)
 <!-- BLOG:END -->
 
 ---
