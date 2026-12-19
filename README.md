@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [This isn’t a cool demo of the latest AI and they’re truthfully not ...](https://kevinbellco.com/this-isn-t-a-cool-demo-of-the-latest-ai-and-they-re-truthfully-not-the-513185/)
+- [The $15K/Month Cartoon Map Business You Can Start With $0 - Ep. #362](https://kevinbellco.com/podcast-the-15k-month-cartoon-map-business-you-can-start-with-0-ep-362-ef6a83/)
 - [Testing out Muse Video2 for the first time and giving it VERY speci...](https://kevinbellco.com/testing-out-muse-video2-for-the-first-time-and-giving-it-very-specific-886128/)
 - [This was an invite to The Koerner Office podcast…](https://kevinbellco.com/this-was-an-invite-to-the-koerner-office-podcast-904628/)
-- [Things to Do in Orange County This Weekend &lpar;Dec 18-20&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-dec-18-20-236513/)
 - [The 2026 WRAP Year-End Review](https://kevinbellco.com/podcast-the-2026-wrap-year-end-review-847aec/)
-- [This Simple $400K/Year Business Only Runs 3 Months a Year - Ep. #361](https://kevinbellco.com/podcast-this-simple-400k-year-business-only-runs-3-months-a-year-ep-361-3b3a75/)
 <!-- BLOG:END -->
 
 ---
