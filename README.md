@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Sub 20min 5k](https://www.youtube.com/shorts/6rvArmvMN20)
+- [Slept in and still managed to workout](https://www.youtube.com/shorts/JkKvohImKT0)
 - [Pre donut workout](https://www.youtube.com/shorts/A_nlWXWsU5U)
 - [3 things about fitness that you should know](https://www.youtube.com/shorts/P5HGslgyCnM)
 - [2min abs… kinda](https://www.youtube.com/shorts/LLnXpP0OJdU)
-- [My 2026 Year-End WRAP &lpar;Wins, Results, Alignment, Pivot&rpar;](https://www.youtube.com/watch?v=lgb8KMtrNKg)
-- [Have you ever done ladder push ups??](https://www.youtube.com/shorts/Hz1TyKQGiKk)
 <!-- YOUTUBE:END -->
 
 ---
