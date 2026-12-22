@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [I am now intentionally leaving in some typos withmy writing these d...](https://kevinbellco.com/i-am-now-intentionally-leaving-in-some-typos-withmy-writing-these-days-144121/)
+- [The crazy part is that this is 1000% how it went. This stuff actual...](https://kevinbellco.com/the-crazy-part-is-that-this-is-1000-how-it-went-this-stuff-actually-wo-165970/)
 - [These are scratches and scuffs on my truck.](https://kevinbellco.com/these-are-scratches-and-scuffs-on-my-truck-119443/)
-- [This isn’t a cool demo of the latest AI and they’re truthfully not ...](https://kevinbellco.com/this-isn-t-a-cool-demo-of-the-latest-ai-and-they-re-truthfully-not-the-513185/)
 - [The $15K/Month Cartoon Map Business You Can Start With $0 - Ep. #362](https://kevinbellco.com/podcast-the-15k-month-cartoon-map-business-you-can-start-with-0-ep-362-ef6a83/)
-- [Testing out Muse Video2 for the first time and giving it VERY speci...](https://kevinbellco.com/testing-out-muse-video2-for-the-first-time-and-giving-it-very-specific-886128/)
-- [This was an invite to The Koerner Office podcast…](https://kevinbellco.com/this-was-an-invite-to-the-koerner-office-podcast-904628/)
+- [This isn’t a cool demo of the latest AI and they’re truthfully not ...](https://kevinbellco.com/this-isn-t-a-cool-demo-of-the-latest-ai-and-they-re-truthfully-not-the-513185/)
 <!-- BLOG:END -->
 
 ---
