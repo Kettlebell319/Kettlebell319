@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
-- [I am now intentionally leaving in some typos withmy writing these d...](https://kevinbellco.com/i-am-now-intentionally-leaving-in-some-typos-withmy-writing-these-days-144121/)
-- [The crazy part is that this is 1000% how it went. This stuff actual...](https://kevinbellco.com/the-crazy-part-is-that-this-is-1000-how-it-went-this-stuff-actually-wo-165970/)
-- [These are scratches and scuffs on my truck.](https://kevinbellco.com/these-are-scratches-and-scuffs-on-my-truck-119443/)
-- [The $15K/Month Cartoon Map Business You Can Start With $0 - Ep. #362](https://kevinbellco.com/podcast-the-15k-month-cartoon-map-business-you-can-start-with-0-ep-362-ef6a83/)
-- [This isn’t a cool demo of the latest AI and they’re truthfully not ...](https://kevinbellco.com/this-isn-t-a-cool-demo-of-the-latest-ai-and-they-re-truthfully-not-the-513185/)
+- [I Started 12 Businesses With AI in 2026. Here&#39;s What Each One Made. - Ep. #363](https://kevinbellco.com/podcast-i-started-12-businesses-with-ai-in-2026-here-s-what-each-one-made-ep-3-335414/)
+- [When you only need 500 people, stop marketing like you need a million](https://kevinbellco.com/when-you-only-need-500-people/)
+- [For 10 years I was in a career I hated.](https://kevinbellco.com/for-10-years-i-was-in-a-career-i-hated-476034/)
+- [Write the blog posts your customers are actually Googling](https://kevinbellco.com/answer-what-customers-search/)
+- [You need a net under your content](https://kevinbellco.com/build-a-net-for-your-content/)
 <!-- BLOG:END -->
 
 ---
