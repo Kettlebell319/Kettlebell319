@@ -31,10 +31,10 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
-- [I Started 12 Businesses With AI in 2026. Here&#39;s What Each One Made. - Ep. #363](https://kevinbellco.com/podcast-i-started-12-businesses-with-ai-in-2026-here-s-what-each-one-made-ep-3-335414/)
-- [When you only need 500 people, stop marketing like you need a million](https://kevinbellco.com/when-you-only-need-500-people/)
+- [Why I Keep Giving This Stuff Away for Free](https://kevinbellco.com/podcast-why-i-keep-giving-this-stuff-away-for-free-0716e9/)
+- [Talking about how great AI is on Twitter is like going to an In-N-O...](https://kevinbellco.com/talking-about-how-great-ai-is-on-twitter-is-like-going-to-an-in-n-out--663084/)
 - [For 10 years I was in a career I hated.](https://kevinbellco.com/for-10-years-i-was-in-a-career-i-hated-476034/)
-- [Write the blog posts your customers are actually Googling](https://kevinbellco.com/answer-what-customers-search/)
+- [When you only need 500 people, stop marketing like you need a million](https://kevinbellco.com/when-you-only-need-500-people/)
 - [You need a net under your content](https://kevinbellco.com/build-a-net-for-your-content/)
 <!-- BLOG:END -->
 
