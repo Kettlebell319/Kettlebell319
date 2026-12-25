@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
-- [Why I Keep Giving This Stuff Away for Free](https://kevinbellco.com/podcast-why-i-keep-giving-this-stuff-away-for-free-0716e9/)
+- [$28K/Month Cleaning Business on 4 Hours a Week - Ep. #364](https://kevinbellco.com/podcast-28k-month-cleaning-business-on-4-hours-a-week-ep-364-84e125/)
+- [Generally speaking, AI voice assistance has NOT been good.](https://kevinbellco.com/generally-speaking-ai-voice-assistance-has-not-been-good-505713/)
 - [Talking about how great AI is on Twitter is like going to an In-N-O...](https://kevinbellco.com/talking-about-how-great-ai-is-on-twitter-is-like-going-to-an-in-n-out--663084/)
+- [Why I Keep Giving This Stuff Away for Free](https://kevinbellco.com/podcast-why-i-keep-giving-this-stuff-away-for-free-0716e9/)
 - [For 10 years I was in a career I hated.](https://kevinbellco.com/for-10-years-i-was-in-a-career-i-hated-476034/)
-- [When you only need 500 people, stop marketing like you need a million](https://kevinbellco.com/when-you-only-need-500-people/)
-- [You need a net under your content](https://kevinbellco.com/build-a-net-for-your-content/)
 <!-- BLOG:END -->
 
 ---
