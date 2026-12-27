@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
-- [$28K/Month Cleaning Business on 4 Hours a Week - Ep. #364](https://kevinbellco.com/podcast-28k-month-cleaning-business-on-4-hours-a-week-ep-364-84e125/)
+- [This is why you need to keep chasing shiny objects. https://t.co/kA...](https://kevinbellco.com/this-is-why-you-need-to-keep-chasing-shiny-objects-https-t-co-kafpaiwa-556543/)
 - [It’s hard to beat this ASMR 🥓 https://t.co/f6uh4ka5ca](https://kevinbellco.com/it-s-hard-to-beat-this-asmr-https-t-co-f6uh4ka5ca-267983/)
 - [This is worth more than remembering. This should be a poster framed...](https://kevinbellco.com/this-is-worth-more-than-remembering-this-should-be-a-poster-framed-on--126638/)
+- [$28K/Month Cleaning Business on 4 Hours a Week - Ep. #364](https://kevinbellco.com/podcast-28k-month-cleaning-business-on-4-hours-a-week-ep-364-84e125/)
 - [Generally speaking, AI voice assistance has NOT been good.](https://kevinbellco.com/generally-speaking-ai-voice-assistance-has-not-been-good-505713/)
-- [Talking about how great AI is on Twitter is like going to an In-N-O...](https://kevinbellco.com/talking-about-how-great-ai-is-on-twitter-is-like-going-to-an-in-n-out--663084/)
 <!-- BLOG:END -->
 
 ---
