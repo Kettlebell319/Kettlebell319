@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Will this BLAST your forearms??](https://www.youtube.com/shorts/JKvL4PZgALo)
+- [Why I Keep Giving This Stuff Away for Free &lpar;The CrossFit Open Source Lesson&rpar;](https://www.youtube.com/watch?v=hOoBtZL-BLg)
 - [Sub 20min 5k](https://www.youtube.com/shorts/6rvArmvMN20)
 - [Slept in and still managed to workout](https://www.youtube.com/shorts/JkKvohImKT0)
 - [Pre donut workout](https://www.youtube.com/shorts/A_nlWXWsU5U)
-- [3 things about fitness that you should know](https://www.youtube.com/shorts/P5HGslgyCnM)
-- [2min abs… kinda](https://www.youtube.com/shorts/LLnXpP0OJdU)
 <!-- YOUTUBE:END -->
 
 ---
