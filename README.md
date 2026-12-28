@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [I’m a Millennial and my nieces and nephews are Gen Z.](https://kevinbellco.com/i-m-a-millennial-and-my-nieces-and-nephews-are-gen-z-691564/)
+- [Niche is the way.](https://kevinbellco.com/niche-is-the-way-945101/)
 - [This is why you need to keep chasing shiny objects. https://t.co/kA...](https://kevinbellco.com/this-is-why-you-need-to-keep-chasing-shiny-objects-https-t-co-kafpaiwa-556543/)
 - [It’s hard to beat this ASMR 🥓 https://t.co/f6uh4ka5ca](https://kevinbellco.com/it-s-hard-to-beat-this-asmr-https-t-co-f6uh4ka5ca-267983/)
 - [This is worth more than remembering. This should be a poster framed...](https://kevinbellco.com/this-is-worth-more-than-remembering-this-should-be-a-poster-framed-on--126638/)
-- [$28K/Month Cleaning Business on 4 Hours a Week - Ep. #364](https://kevinbellco.com/podcast-28k-month-cleaning-business-on-4-hours-a-week-ep-364-84e125/)
-- [Generally speaking, AI voice assistance has NOT been good.](https://kevinbellco.com/generally-speaking-ai-voice-assistance-has-not-been-good-505713/)
 <!-- BLOG:END -->
 
 ---
