@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
-- [I’m a Millennial and my nieces and nephews are Gen Z.](https://kevinbellco.com/i-m-a-millennial-and-my-nieces-and-nephews-are-gen-z-691564/)
+- [He Hit $150K in a Month Getting Small Businesses Free Press - Ep. #365](https://kevinbellco.com/podcast-he-hit-150k-in-a-month-getting-small-businesses-free-press-ep-365-b4cb1b/)
+- [I met a 19 yo today that&#39;s been an entrepreneur and making money si...](https://kevinbellco.com/i-met-a-19-yo-today-that-s-been-an-entrepreneur-and-making-money-since-800182/)
 - [Niche is the way.](https://kevinbellco.com/niche-is-the-way-945101/)
+- [I’m a Millennial and my nieces and nephews are Gen Z.](https://kevinbellco.com/i-m-a-millennial-and-my-nieces-and-nephews-are-gen-z-691564/)
 - [This is why you need to keep chasing shiny objects. https://t.co/kA...](https://kevinbellco.com/this-is-why-you-need-to-keep-chasing-shiny-objects-https-t-co-kafpaiwa-556543/)
-- [It’s hard to beat this ASMR 🥓 https://t.co/f6uh4ka5ca](https://kevinbellco.com/it-s-hard-to-beat-this-asmr-https-t-co-f6uh4ka5ca-267983/)
-- [This is worth more than remembering. This should be a poster framed...](https://kevinbellco.com/this-is-worth-more-than-remembering-this-should-be-a-poster-framed-on--126638/)
 <!-- BLOG:END -->
 
 ---
