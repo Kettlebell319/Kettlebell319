@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Tired dad workout](https://www.youtube.com/shorts/j9FwV6qFMPk)
+- [Best body weight workout??](https://www.youtube.com/shorts/e59ZTrXio5E)
 - [It’s hybrid athlete day. Let’s get after it!](https://www.youtube.com/shorts/szDC6DOa1vY)
 - [Will this BLAST your forearms??](https://www.youtube.com/shorts/JKvL4PZgALo)
 - [Why I Keep Giving This Stuff Away for Free &lpar;The CrossFit Open Source Lesson&rpar;](https://www.youtube.com/watch?v=hOoBtZL-BLg)
-- [Sub 20min 5k](https://www.youtube.com/shorts/6rvArmvMN20)
-- [Slept in and still managed to workout](https://www.youtube.com/shorts/JkKvohImKT0)
 <!-- YOUTUBE:END -->
 
 ---
