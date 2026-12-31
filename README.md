@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [Somebody Pinch Me](https://kevinbellco.com/podcast-somebody-pinch-me-daefcb/)
+- [I read 26 books in 2026… here&#39;s every one of them in the order I fi...](https://kevinbellco.com/i-read-26-books-in-2026-here-s-every-one-of-them-in-the-order-i-finish-410872/)
 - [He Hit $150K in a Month Getting Small Businesses Free Press - Ep. #365](https://kevinbellco.com/podcast-he-hit-150k-in-a-month-getting-small-businesses-free-press-ep-365-b4cb1b/)
 - [I had a call with a guy that owns 27 dental practices and is lookin...](https://kevinbellco.com/i-had-a-call-with-a-guy-that-owns-27-dental-practices-and-is-looking-f-718770/)
 - [I met a 19 yo today that&#39;s been an entrepreneur and making money si...](https://kevinbellco.com/i-met-a-19-yo-today-that-s-been-an-entrepreneur-and-making-money-since-800182/)
-- [Niche is the way.](https://kevinbellco.com/niche-is-the-way-945101/)
-- [I’m a Millennial and my nieces and nephews are Gen Z.](https://kevinbellco.com/i-m-a-millennial-and-my-nieces-and-nephews-are-gen-z-691564/)
 <!-- BLOG:END -->
 
 ---
