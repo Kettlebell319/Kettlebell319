@@ -31,11 +31,11 @@
   ## 📝 Latest Blog Posts
 
   <!-- BLOG:START -->
+- [Find a Company Everyone Hates, Then Do This &lpar;$0, No Followers&rpar; - Ep. #366](https://kevinbellco.com/podcast-find-a-company-everyone-hates-then-do-this-0-no-followers-ep-366-eede6b/)
+- [You don’t need much to start a business, and you also don’t need mu...](https://kevinbellco.com/you-don-t-need-much-to-start-a-business-and-you-also-don-t-need-much-t-493018/)
+- [Things to Do in Orange County This Weekend &lpar;Jan 1-3&rpar;](https://kevinbellco.com/newsletter-things-to-do-in-orange-county-this-weekend-jan-1-3-882084/)
 - [Somebody Pinch Me](https://kevinbellco.com/podcast-somebody-pinch-me-daefcb/)
 - [I read 26 books in 2026… here&#39;s every one of them in the order I fi...](https://kevinbellco.com/i-read-26-books-in-2026-here-s-every-one-of-them-in-the-order-i-finish-410872/)
-- [He Hit $150K in a Month Getting Small Businesses Free Press - Ep. #365](https://kevinbellco.com/podcast-he-hit-150k-in-a-month-getting-small-businesses-free-press-ep-365-b4cb1b/)
-- [I had a call with a guy that owns 27 dental practices and is lookin...](https://kevinbellco.com/i-had-a-call-with-a-guy-that-owns-27-dental-practices-and-is-looking-f-718770/)
-- [I met a 19 yo today that&#39;s been an entrepreneur and making money si...](https://kevinbellco.com/i-met-a-19-yo-today-that-s-been-an-entrepreneur-and-making-money-since-800182/)
 <!-- BLOG:END -->
 
 ---
