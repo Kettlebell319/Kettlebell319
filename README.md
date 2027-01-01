@@ -19,11 +19,11 @@
 ## 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Somebody Pinch Me &lpar;My W-2 Funded a Lot of Failures&rpar;](https://www.youtube.com/watch?v=DtVuZMTmfEM)
 - [Tired dad workout](https://www.youtube.com/shorts/j9FwV6qFMPk)
 - [Best body weight workout??](https://www.youtube.com/shorts/e59ZTrXio5E)
 - [It’s hybrid athlete day. Let’s get after it!](https://www.youtube.com/shorts/szDC6DOa1vY)
 - [Will this BLAST your forearms??](https://www.youtube.com/shorts/JKvL4PZgALo)
-- [Why I Keep Giving This Stuff Away for Free &lpar;The CrossFit Open Source Lesson&rpar;](https://www.youtube.com/watch?v=hOoBtZL-BLg)
 <!-- YOUTUBE:END -->
 
 ---
